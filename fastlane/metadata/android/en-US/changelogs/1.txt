@@ -1,0 +1,1 @@
+First release: Classic mode, four maths modes (Add, Subtract, Multiply, Divide), themes, stats and offline play.

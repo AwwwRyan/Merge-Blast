@@ -1,0 +1,11 @@
+name: merge_blast_engine
+description: Pure-Dart game engine for Merge Blast (no Flutter dependency).
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

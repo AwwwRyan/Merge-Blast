@@ -1,0 +1,26 @@
+Merge Blast is a relaxing, satisfying number puzzle. Drag colourful blocks onto the 8×8 board, merge matching numbers and clear full rows and columns. Easy to learn, hard to put down.
+
+HOW TO PLAY
+• Drag one of the three pieces onto the board. A preview shows exactly where it lands and which lines it will clear.
+• Two equal numbers side by side merge into one: 2+2 makes 4, then 4+4 makes 8, and the chain keeps going.
+• Fill a whole row or column to clear it. Clear lines on consecutive moves to build a combo multiplier.
+• The game ends when none of your pieces fit. How far can you go?
+
+MATHS MODES
+Train your brain with four extra modes. A target number sits above the board, and neighbours that make it pop:
+• Add: put two numbers that add up to the target next to each other.
+• Subtract: neighbours whose difference is the target.
+• Multiply: practise your times tables.
+• Divide: find numbers that divide exactly.
+Every pop shows the equation, like 3 × 4 = 12. The target changes with each new set of pieces.
+
+FEATURES
+• Classic mode plus four maths modes, each with its own best score
+• Satisfying merges, line-clear sweeps, combos and confetti when you beat your best
+• Fair, consistent difficulty: the same rules for every player
+• Colour themes to unlock with coins you earn by playing
+• Stats: best scores, top tile, lines cleared, best combo and more
+• Plays fully offline, and your game is saved automatically
+• Retro electro soundtrack and crisp sound effects (both can be switched off)
+
+Merge Blast is free to play and supported by ads. Watching an ad is always optional: you can choose to watch one for a revive, an undo, new pieces or double coins.

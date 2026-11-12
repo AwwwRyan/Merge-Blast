@@ -1,0 +1,11 @@
+Dance field
+Author: centurionofwar (https://opengameart.org/users/centurionofwar)
+Source: https://opengameart.org/content/dance-field
+File:   https://opengameart.org/sites/default/files/dance_field_2.ogg (unmodified; renamed to dance_field_loop.ogg)
+
+License: CC0 1.0 Universal (Public Domain Dedication), as stated in the
+licence field of the OpenGameArt page above (checked 2026-11-11).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+OpenGameArt does not ship a separate licence file with downloads; this note
+records the licence and where it was taken from.
